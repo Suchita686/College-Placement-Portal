@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Placement Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span>Pune vidyarthi griha's college </span> of science and technology </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#companies">Companies</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#register" class="nav-button">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="tag">BUILD YOUR FUTURE WITH US</p>
+        <h1>	Welcome to <br><span>College Placement Portal</span></h1>
+        <p class="intro">A simple place for students to explore companies, check placement events and take the first step towards their careers.</p>
+        <a class="button" href="#companies">Explore companies <span>→</span></a>
+      </div>
+      <div class="hero-card">
+        <div class="card-top"><span>PLACEMENT DRIVE</span><span class="live-dot">● OPEN</span></div>
+        <div class="big-number">2026</div>
+        <h3>Your future is<br>one application away.</h3>
+        <div class="card-bottom"><span>YOUR COLLEGE PLACEMENT CELL</span><span>✦</span></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-kicker">01 — ABOUT</div>
+      <div>
+        <h2>Connecting students<br>with <span>opportunity.</span></h2>
+        <p>The College Placement Portal is designed to connect students with employment and internship opportunities. It provides information about recruiting companies, upcoming placement activities, interview schedules and student registration.
+
+Our aim is to help students prepare for their careers and make the campus recruitment process easier and more organized.</p>
+      </div>
+    </section>
+
+    <section class="section companies" id="companies">
+      <div class="section-kicker">02 — OPPORTUNITIES</div>
+      <div class="section-title">
+        <h2>Explore companies</h2>
+        <p>Example companies for this demo portal.</p>
+      </div>
+      <div class="company-grid">
+        <article class="company-card"><div class="company-icon purple">T</div><h3>TCS</h3><p>IT Services · Software</p><span class="role">Junior Web Developer</span></article>
+        <article class="company-card"><div class="company-icon orange">D</div><h3>Infosys</h3><p>Analytics · Technology</p><span class="role">Data Analyst Intern</span></article>
+        <article class="company-card"><div class="company-icon green">C</div><h3>Wipro</h3><p>Design · Digital</p><span class="role">UI Design Intern</span></article>
+      </div>
+      <p class="demo-note">Note: These are sample listings for a student project, not live vacancies.</p>
+    </section>
+
+    <section class="section schedule" id="schedule">
+      <div class="section-kicker">03 — IMPORTANT DATES</div>
+      <div class="section-title"><h2>Placement schedule</h2><p>Sample campus recruitment timetable.</p></div>
+      <div class="schedule-list">
+        <article class="schedule-row"><div class="date"><b>10</b><span>OCT 2026</span></div><div class="event"><h3>Aptitude Test</h3><p>10:00 AM · Computer Lab</p></div><span class="event-type">ASSESSMENT</span></article>
+        <article class="schedule-row"><div class="date"><b>12</b><span>OCT 2026</span></div><div class="event"><h3>Technical Interview</h3><p>11:00 AM · Seminar Hall</p></div><span class="event-type">INTERVIEW</span></article>
+        <article class="schedule-row"><div class="date"><b>14</b><span>OCT 2026</span></div><div class="event"><h3>HR Interview</h3><p>2:00 PM · Seminar Hall</p></div><span class="event-type">INTERVIEW</span></article>
+      </div>
+    </section>
+
+    <section class="section register" id="register">
+      <div class="section-kicker">04 — STUDENT REGISTRATION</div>
+      <div class="register-layout">
+        <div><h2>Ready to take<br>the <span>next step?</span></h2><p>Fill in your details to register your interest in campus placement activities.</p></div>
+        <form id="registrationForm">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your full name" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" required>
+          <lable for="Mobile">Mobile Number</lable>
+          <input id="mobile" name="mobile" type="mob" placeholder="Enter your 10-Digit mobile Number">
+          <label for="course">Course / Department</label>
+          <input id="course" name="course" type="text" placeholder="e.g. B.Sc. IT" required>
+          <label for="interest">Area of interest</label>
+          <select id="interest" name="interest" required>
+            <option value="">Select an area</option>
+            <option>Web Development</option><option>Software Development</option><option>Data Analytics</option><option>UI/UX Design</option>
+          </select>
+          <button class="button submit-btn" type="submit">Submit registration <span>→</span></button>
+          <p id="formMessage" class="form-message" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>Student Placement Portal · Mini Project</p><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
